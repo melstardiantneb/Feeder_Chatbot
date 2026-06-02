@@ -4,3 +4,4 @@ plotly
 openai
 psycopg2-binary
 sqlalchemy
+sentence-transformers
