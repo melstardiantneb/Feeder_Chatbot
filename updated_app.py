@@ -22,9 +22,14 @@ model = load_model()
 # =========================================================
 # POSTGRESQL CONNECTION
 # =========================================================
+#LOCAL POSTGRES
+#engine = create_engine(
+#    "postgresql://postgres:1234567@localhost:5432/tnpdcl_dev"
+#)
 
+#SUPABASE
 engine = create_engine(
-    "postgresql://postgres:1234567@localhost:5432/tnpdcl_dev"
+    "postgresql://postgres.juhqhjemoehevjobkpfk:snRfjNZ_yAf9KU.@aws-1-ap-southeast-1.pooler.supabase.com:6543/postgres"
 )
 
 # =========================================================
