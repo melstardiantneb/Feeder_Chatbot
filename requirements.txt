@@ -3,3 +3,4 @@ pandas
 plotly
 openai
 psycopg2-binary
+sqlalchemy
